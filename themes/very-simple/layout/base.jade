@@ -4,7 +4,7 @@ else
   - var current_title = config.title
 
 if (config.root != '/')
-  - var root = config.root
+  - var root = config.root.replace(/\/$/, '')
 else
   - var root = ''
 
@@ -103,7 +103,7 @@ html
           .footer
             - var year = date(new Date(), 'YYYY');
             = '© ' + year + ' '
-            a(href='/', rel='nofollow')= config.author
+            a(href=config.root, rel='nofollow')= config.author
 
     if theme.fancybox
       link(rel='stylesheet', type='text/css', href="//cdn.bootcss.com/fancybox/2.1.5/jquery.fancybox.css")

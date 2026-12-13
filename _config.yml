@@ -13,8 +13,8 @@ timezone:
 
 # URL
 ## If your site is put in a subdirectory, set url as 'http://yoursite.com/child' and root as '/child/'
-url: http://news.jier.in
-root: /
+url: https://kx-code.github.io/breaking-news
+root: /breaking-news/
 permalink: :year/:month/:day/:title/
 permalink_defaults:
 
